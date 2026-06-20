@@ -2,7 +2,7 @@
 
 A multi-page Power BI dashboard analyzing a synthetic healthcare dataset of **54,966 patient records**, built to give hospital management a single, interactive view of patient admissions, clinical outcomes, billing performance, and demographic trends.
 
-![Home Page](screenshots/01-home.png)
+![Home Page](screenshots/1.png)
 
 ## 📌 Project Overview
 
@@ -29,35 +29,35 @@ This project simulates a real-world healthcare BI use case: turning raw patient-
 ### 1. Home
 Branded landing page with navigation to all report pages.
 
-![Home](screenshots/01-home.png)
+![Home](screenshots/1.png)
 
 ### 2. Executive Overview
 High-level snapshot of patient volume, billing, and admission trends.
 - **Total Patients:** 54.966K · **Total Billing:** 1.40bn · **Avg Billing Amount:** 25.54K · **Avg Length of Stay:** 15.50
 - Admission Type breakdown (Elective / Urgent / Emergency), patient distribution by Medical Condition, patient volume trend by year (2019–2024)
 
-![Executive Overview](screenshots/02-executive-overview.png)
+![Executive Overview](screenshots/2.png)
 
 ### 3. Clinical Analysis
 Diagnoses, test results, and treatment patterns across the patient population.
 - **Most Common Condition:** Arthritis · **% Abnormal Results:** 33.54% · **Avg Age:** 51.54
 - Medical Condition × Test Results breakdown, medication distribution table, length of stay by condition, patients by age group
 
-![Clinical Analysis](screenshots/03-clinical-analysis.png)
+![Clinical Analysis](screenshots/3.png)
 
 ### 4. Financial Analysis
 Revenue performance by insurance provider, admission type, and hospital.
 - **Top Hospital by Revenue:** Johnson PLC · **Total Billing:** 1.40bn · **Avg Billing Amount:** 25.54K
 - Billing by Insurance Provider, Age vs. Billing Amount by Medical Condition, billing by hospital (treemap), billing by Admission Type
 
-![Financial Analysis](screenshots/04-financial-analysis.png)
+![Financial Analysis](screenshots/4.png)
 
 ### 5. Demographics & Hospital Performance
 Patient mix and hospital-level comparison on volume and length of stay.
 - **% Male:** 50.02% · **% Female:** 49.98% · **Most Common Blood Type:** A- · **Avg Age:** 51.54
 - Gender distribution, blood type breakdown, length of stay by hospital, patient volume by hospital
 
-![Demographics & Hospital Performance](screenshots/05-demographics-hospital-performance.png)
+![Demographics & Hospital Performance](screenshots/5.png)
 
 ## 🧮 Key DAX Measures
 
